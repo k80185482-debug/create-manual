@@ -7,7 +7,7 @@ type openaiTypes = {
   prompt:string
 }
 
-const openai = new OpenAI({ apiKey:process.env.NEXT_PUBLIC_OPENAI_KEY});
+const openai = new OpenAI({ apiKey:process.env.OPENAI_API_KEY});
 
 export async function POST(req:NextRequest){
   const {model,system,prompt}=(await req.json()) as openaiTypes;

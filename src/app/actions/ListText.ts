@@ -2,7 +2,7 @@
 
 import OpenAI from "openai";
 
-const openai = new OpenAI({ apiKey:process.env.NEXT_PUBLIC_OPENAI_KEY});
+const openai = new OpenAI({ apiKey:process.env.OPENAI_API_KEY});
 
 export async function listText(ManualText: string) {
   const response =await openai.chat.completions.create({
